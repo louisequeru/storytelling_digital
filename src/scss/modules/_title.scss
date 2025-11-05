@@ -1,0 +1,19 @@
+.title {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.title-character {
+  opacity: 0;
+}
+
+.title-marjane {
+  background-color: green;
+  width: 300px;
+  height: 300px;
+  margin-top: 100px;
+}

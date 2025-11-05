@@ -1,0 +1,48 @@
+.introduction {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: magenta;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.introduction-bubble-1 {
+  height: 100px;
+  width: 300px;
+  background-color: aquamarine;
+  opacity: 0;
+}
+.introduction-bubble-2 {
+  height: 100px;
+  width: 300px;
+  background-color: aquamarine;
+  opacity: 0;
+}
+.introduction-bubble-3 {
+  height: 100px;
+  width: 300px;
+  background-color: aquamarine;
+  opacity: 0;
+}
+
+.introduction-choices {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  justify-content: space-between;
+  opacity: 0;
+}
+
+.introduction-choice-1 {
+  width: 400px;
+  height: 100px;
+  background-color: red;
+}
+.introduction-choice-2 {
+  width: 400px;
+  height: 100px;
+  background-color: red;
+}
