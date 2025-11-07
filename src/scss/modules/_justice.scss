@@ -1,0 +1,53 @@
+.justice-mask {
+  border: 5px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 100vh;
+}
+
+.justice-stories {
+  height: 100%;
+  display: inline-flex;
+  border: 5px solid red;
+  border-radius: 5px;
+}
+
+.justice-stories .justice-story {
+  width: calc(100vw - 30px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 5px solid blue;
+}
+
+footer {
+  height: 200vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111;
+}
+
+.justice-footer-container {
+  position: relative;
+  width: 400px;
+  height: 300px;
+  overflow: hidden;
+}
+
+.justice-footer {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-color: brown;
+}
+
+.justice-footer-mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  z-index: 2;
+}

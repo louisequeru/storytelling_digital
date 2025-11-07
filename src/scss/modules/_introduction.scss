@@ -14,12 +14,14 @@
   width: 300px;
   background-color: aquamarine;
   opacity: 0;
+  cursor: url("../img/Sans titre-1.png"), auto;
 }
 .introduction-bubble-2 {
   height: 100px;
   width: 300px;
   background-color: aquamarine;
   opacity: 0;
+  cursor: url("../img/Sans titre-2.png"), auto;
 }
 .introduction-bubble-3 {
   height: 100px;
@@ -40,9 +42,11 @@
   width: 400px;
   height: 100px;
   background-color: red;
+  cursor: pointer;
 }
 .introduction-choice-2 {
   width: 400px;
   height: 100px;
   background-color: red;
+  cursor: pointer;
 }
